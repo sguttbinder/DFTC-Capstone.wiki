@@ -1,0 +1,1 @@
+Welcome to the Don't Forget The Code Wiki! This capstone project was created by Steve Guttbinder for his App Academy Solo React project. The goal of the site was to clone functionality of [Remember The Milk]
