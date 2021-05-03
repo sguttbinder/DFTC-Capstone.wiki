@@ -1,1 +1,1 @@
-![](https://lucid.app/publicSegments/view/b93a43f5-fe7a-4e2a-bbd7-25a33da0bd8f/image.jpeg)
+![](https://lucid.app/publicSegments/view/a569b906-df90-47d4-9648-b3584d94829f/image.jpeg)
